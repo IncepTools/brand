@@ -27,9 +27,41 @@ the `[` of a code block — tools, and the code that builds them.
 | File | Use |
 |---|---|
 | [`logo/lockup.svg`](logo/lockup.svg) · [`-dark`](logo/lockup-dark.svg) | Default. Mark + wordmark + "BUILD IN THE OPEN". |
-| [`logo/lockup-sponsored.svg`](logo/lockup-sponsored.svg) · [`-dark`](logo/lockup-sponsored-dark.svg) | Co-branded. Mark + wordmark + "by DataDack". Use wherever the sponsorship should be explicit: conference slides, sponsor walls, the org profile header. |
+| [`logo/lockup-sponsored.svg`](logo/lockup-sponsored.svg) · [`-dark`](logo/lockup-sponsored-dark.svg) | Co-branded. IncepTools lockup, a divider rule, then the DataDack mark and wordmark. Use wherever the sponsorship should be explicit: conference slides, sponsor walls, the organization profile header. |
 
 PNG renders at 2000px wide sit beside each SVG.
+
+## Sponsor assets
+
+IncepTools is sponsored by **[DataDack](https://www.datadack.com)**
+([github.com/DataDack](https://github.com/DataDack)).
+
+| File | Use |
+|---|---|
+| [`sponsor/sponsored-by-datadack.svg`](sponsor/sponsored-by-datadack.svg) · [`-dark`](sponsor/sponsored-by-datadack-dark.svg) | A self-contained badge. Drop it in a README footer, a slide corner, or a site footer. PNG renders at 900px sit beside each. |
+| [`sponsor/datadack-icon.png`](sponsor/datadack-icon.png) | The DataDack mark on its own, 512px. |
+| [`logo/lockup-sponsored.svg`](logo/lockup-sponsored.svg) · [`-dark`](logo/lockup-sponsored-dark.svg) | The full co-branded lockup. |
+
+In a README, link the badge to DataDack rather than leaving it inert:
+
+```html
+<a href="https://github.com/DataDack">
+  <img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack.svg#gh-light-mode-only"
+       alt="Sponsored by DataDack" height="48">
+</a>
+```
+
+### DataDack's marks are DataDack's
+
+`sponsor/datadack-icon.png` and the DataDack wordmark are **DataDack's
+trademarks**, reproduced here with permission for use in IncepTools material.
+They are *not* covered by this repository's CC BY 4.0 licence, and nothing here
+grants you a right to use them. Don't recolour, rotate, outline or redraw the
+DataDack mark, and don't use it to suggest DataDack endorses your own project.
+
+The DataDack gold — `#F8D068`, `#E8B838`, `#C89820` — is listed only so our
+own layouts can sit beside it without clashing. It is not an IncepTools colour
+and does not belong in IncepTools artwork.
 
 ## Colour
 
@@ -68,6 +100,7 @@ use Ink or Muted for anything a person has to read.
 logo/      mark, lockups (SVG + 2000px PNG), avatars (500px)
 favicon/   16, 32, 48, 64, 180, 512 px PNG
 social/    1280×640 repository social preview card
+sponsor/   DataDack sponsor badges and mark — see Sponsor assets above
 ```
 
 ### Typeface
@@ -93,4 +126,4 @@ If you aren't sure, [open an issue](https://github.com/IncepTools/brand/issues) 
 
 ---
 
-<sub>IncepTools is sponsored by <b>DataDack</b>.</sub>
+<sub>IncepTools is sponsored by <a href="https://github.com/DataDack"><b>DataDack</b></a>.</sub>
